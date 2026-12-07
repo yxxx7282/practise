@@ -1,0 +1,21 @@
+# PyCharm / IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 环境变量与密钥（API Key 千万不要提交！）
+.env
+.env.*
+*.key
+secrets*
+
+# 系统文件
+.DS_Store
+Thumbs.db
